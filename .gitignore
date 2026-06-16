@@ -1,0 +1,13 @@
+# Environment
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Downloaded data
+downloads/
+
+# Python
+__pycache__/
+*.pyc
